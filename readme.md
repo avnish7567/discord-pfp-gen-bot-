@@ -79,5 +79,5 @@ Open issues for bugs, ideas, or improvements.
 ## 📄 License
 
 MIT License © 2025  
-Made with ❤️ by SynoBoosts Team
+Made with ❤️ by LunaBoosts Team
 
