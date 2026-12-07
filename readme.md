@@ -58,14 +58,14 @@ python bot.py
 ## 👥 Join Our Community
 
 Need help or want to contribute?  
-[🔗 https://discord.gg/synoboosts](https://discord.gg/synoboosts)
+[🔗 https://discord.gg/lunaboosts](https://discord.gg/vMyeqaewnC)
 
 ---
 
 ## ☕ Support Development
 
 If you find this bot helpful, consider supporting us:  
-[ko-fi.com/truexch](https://ko-fi.com/truexch)
+Ltc : LhGiZyEi3ZhBitBikQiWh5hnxuu2d8y3MW
 
 ---
 
